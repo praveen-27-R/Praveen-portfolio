@@ -3,7 +3,7 @@
 
 export const socials = [
   { id: 'github', label: 'GitHub', url: 'https://github.com/praveen-27-R', icon: 'github' },
-  { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/praveen-kumar-243b45314', icon: 'linkedin' },
+  { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/in/praveen2829', icon: 'linkedin' },
   { id: 'email', label: 'Email', url: 'mailto:praveen10a2005@gmail.com', icon: 'mail' },
   { id: 'phone', label: 'Phone', url: 'tel:+919894891974', icon: 'phone' },
 ]
