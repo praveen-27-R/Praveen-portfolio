@@ -31,7 +31,7 @@ export const profile = {
     { label: 'Certificates', value: '8' },
   ],
 
-  resumeUrl: './Pravee_kumar_Resume.pdf',
+  resumeUrl: './Praveen kumr R  Resume.pdf',
 }
 
 export default profile
